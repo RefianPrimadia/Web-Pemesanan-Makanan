@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<title>Pembayaran</title>
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top" style="background-color: rgb(4, 43, 4);">
+    <div class="container">
+        <a class="navbar-brand text-white" href="dashboard.html">
+            Kedai Nyonya Rumah
+        </a>
+        <div class="navbar-nav ms-auto">
+            <a class="nav-link text-white" href="dashboard.html">Dashboard</a>
+            <a class="nav-link text-white" href="login.html" onclick="logout()">Logout</a>
+        </div>
+    </div>
+</nav>
+
+<section class="bg-dua" style="min-height: 85vh; padding: 40px 0;">
+    <div class="container">
+
+        <h2 class="text-center mb-4" style="color: rgb(4, 43, 4);">PEMBAYARAN</h2>
+
+        <div class="payment-box">
+            <h5>Informasi Pelanggan</h5>
+            <p id="infoUser"></p>
+            <p id="infoMeja"></p>
+
+            <h5>Detail Pesanan</h5>
+            <table class="payment-table">
+                <thead>
+                    <tr>
+                        <th>Menu</th>
+                        <th>Qty</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+                <tbody id="listPesanan"></tbody>
+            </table>
+
+            <p class="total-bayar" id="totalAkhir"></p>
+
+            <div class="text-center">
+                <button class="btn-bayar" onclick="konfirmasiBayar()">Konfirmasi Bayar</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer class="text-white py-4" style="background-color: rgb(4, 43, 4);">
+    <div class="container text-center">
+        <h4 class="mb-1">&copy; KedaiNyonyaRumah</h4>
+    </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/pembayaran.js"></script>
+
+</body>
+</html>

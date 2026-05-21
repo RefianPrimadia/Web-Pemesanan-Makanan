@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<title>Dashboard User</title>
+
+<style>
+body{
+font-family: Arial;
+background:#f4f4f4;
+}
+
+img{
+width:10%;
+}
+</style>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top" style="background-color: rgb(4, 43, 4);">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#beranda">
+            Kedai Nyonya Rumah
+            </a>
+
+            <!-- Button Hamburger -->
+            <button class="nav-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Bagian Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link text-white" href="#menu">Daftar Menu</a>
+                    <a class="nav-link text-white" href="pesanan.html">Riwayat</a>
+                    <a class="nav-link text-white" href="login.html" onclick="logout()">Logout</a>
+                </div>
+            </div>
+        </div>
+</nav>
+
+<section id="tentangkami" class="bg-satu">
+        <div class="container">
+            <h2 class="text-center pt-5" style="color: aliceblue;">Halo selamat datang, User!</h2>
+
+            <div class="row align-item-center">
+                <!-- Untuk Logo -->
+                <div class="col-md-3 mb-5 mb-md-5">
+                    <img src="assets/logo.png" class="rounded logo-img">
+                </div>
+
+                <!-- Untuk Teksnya -->
+                <div class="col-md-8 my-5 mb-5">
+                    <p style="text-align:justify; color: aliceblue; text-align: justify;">Rasakan kehangatan dan cita rasa autentik masakan Indonesia yang diolah dengan penuh cinta. Dari resep warisan keluarga hingga kreasi modern yang memanjakan lidah, Setiap hidangan kami buat dari bahan segar pilihan. <br> Nikmati Suasana yang bersahabat, Baik untuk makan berssama keluarga, berkumpul dengan sahabat atau sekedar menikmati secangkir kopi, Kedai Nyonya Rumah selalu siap menyambut anda dengan senyum </p>
+            </div>
+        </div>
+</section>
+
+
+    <section id="menu" class="bg-dua">
+        <div class="container">
+            <h2 style="margin-top: 20px;">MENU</h2>
+        <div class="row">
+            <div class="col-md-6 my-3 p-4" style="align-items: center;">
+                <div class="card">
+                    <img src="assets/Nasi-Campur-Bali.png" class="gambar-menu">
+                    <h4 style="margin-left: 10px;">NASI CAMPUR BALI</h4>
+                    <p style="margin-left: 10px;"><b>Nasi Campur khas bali dengan Rempah yang autentik dan gurih</b></p>
+                    <div class="price">Rp.65.000</div>
+                    <button onclick="pesan('Nasi Campur Bali',65000)" class="btn-style">Pesan</button>
+                    <br>
+                </div>
+            </div>
+            
+            <div class="col-md-6 my-3 p-4">
+                <div class="card">
+                    <img src="assets/Nasi-Goreng.png" class="gambar-menu">
+                    <h4 style="margin-left: 10px;">NASI GORENG</h4>
+                    <p style="margin-left: 10px;"><b>Nasi Goreng Rempah yang autentik dengan acar yang segar dan kerupuk udang</b></p>
+                    <div class="price">Rp.40.000</div>
+                    <button onclick="pesan('Nasi Goreng',40000)" class="btn-style">Pesan</button>
+                    <br>
+                </div>
+            </div>
+</div> <!--TUTUP ROW 1-->
+
+        <div class="row">
+            <div class="col-md-6 my-3 p-4">
+                <div class="card">
+                    <img src="assets/nasi-sei-sapi.png" class="gambar-menu">
+                    <h4 style="margin-left: 10px;">NASI SEI SAPI</h4>
+                    <p style="margin-left: 10px;"><b>Nasi Hangat dengan sei sapi empuk kaya rasa yang Gurih dan Autentik</b></p>
+                    <div class="price">Rp.55.000</div>
+                    <button onclick="pesan('Nasi Sei Sapi',55000)" class="btn-style">Pesan</button>
+                    <br>
+                </div>
+            </div>
+
+            <div class="col-md-6 my-3 p-4">
+                <div class="card">
+                    <img src="assets/Nasi-Tongseng-Kambing.png" class="gambar-menu">
+                    <h4>NASI TONGSENG KAMBING</h4>
+                    <p><b>Tongseng kambing dengan kuah santan gurih, rempah melimpah yang nikmat</b></p>
+                    <div class="price">Rp.45.000</div>
+                    <button onclick="pesan('Nasi Tongseng Kambing',45000)" class="btn-style">Pesan</button>
+                    <br>
+                </div>
+            </div>
+</div>  <!--TUTUP ROW 2-->
+    </div>
+    </section>
+
+<footer class="text-white py-4" style="background-color: rgb(4, 43, 4);;">
+    <div class="container text-center">
+        <h4 class="mb-1">&copy; KedaiNyonyaRumah</h3>
+    </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

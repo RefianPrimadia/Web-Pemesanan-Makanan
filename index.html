@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web UKK-REFIAN PRIMADIA</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top" style="background-color: rgb(4, 43, 4);">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#beranda">
+            Kedai Nyonya Rumah
+            </a>
+
+            <!-- Button Hamburger -->
+            <button class="nav-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Bagian Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link text-white" href="#beranda">Beranda</a>
+                    <a class="nav-link text-white" href="#tentangkami">Tentang Kami</a>
+                    <a class="nav-link text-white" href="#menu">Daftar Menu</a>
+                    <a class="nav-link text-white" href="#kontak">Kontak</a>
+                    <a class="nav-link text-white" href="login.html">Login</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="beranda" class="bg-dua">
+            <img class="header-img" src="assets/header.png" alt="Header">   
+    </section>
+
+    <section id="tentangkami" class="bg-satu">
+        <div class="container">
+            <h2 class="text-center mb-4 pt-5" style="color: aliceblue;">Tentang Kami</h2>
+
+            <div class="row align-item-center">
+                <!-- Untuk Logo -->
+                <div class="col-md-4 mb-5 mb-md-0">
+                    <img src="assets/logo.png" class="rounded logo-img">
+                </div>
+
+                <!-- Untuk Teksnya -->
+                <div class="col-md-8 my-5 mb-5">
+                    <p style="text-align:justify; color: aliceblue; text-align: justify;">Nyonya Rumah merupakan representatif dari Ny. Julie Sutardjana sebagai pendiri dari usaha Kedai Nyonya Rumah yang telah mencintai dan menjadikan dunia kuliner sebagai hobi, sejak usia 10 tahun. Setelah melalui berbagai proses yang cukup panjang dengan usaha dan kegigihannya, Ny. Julie berhasil mendirikan bisnis kuliner Kedai Nyonya Rumah pada tahun 1999 dan terus berkembang serta berinovasi hingga sekarang.
+                        Selain resto dan bar, Kedai Nyonya Rumah juga memiliki cake shop, dimana terdapat berbagai variant bakery yang lezat dan unik. Kedai Nyonya Rumah yang telah beroperasional selama lebih dari 20 tahun, dan menjadi salah satu destinasi kuliner favorite yang melegenda serta mempunyai banyak prestasi di Kota Bandung. Tidak hanya sukses di dunia kuliner, Ny. Julie juga membuat berbagai buku resep dan aktif menulis di berbagai media.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="bg-dua">
+        <div class="container">
+            <h2 style="margin-top: 20px;">MENU</h2>
+        <div class="row">
+            <div class="col-md-6 my-3 p-4" style="align-items: center;">
+                <div class="card">
+                    <img src="assets/Nasi-Campur-Bali.png" class="gambar-menu">
+                    <h4 style="margin-left: 10px;">NASI CAMPUR BALI</h4>
+                    <p style="margin-left: 10px;"><b>Nasi Campur khas bali dengan Rempah yang autentik dan gurih</b></p>
+                    <div class="price">Rp.65.000</div>
+                    <button onclick="pesan('Nasi Campur Bali',1)" class="btn-style">Pesan</button>
+                    <br>
+                </div>
+            </div>
+            
+            <div class="col-md-6 my-3 p-4">
+                <div class="card">
+                    <img src="assets/Nasi-Goreng.png" class="gambar-menu">
+                    <h4 style="margin-left: 10px;">NASI GORENG</h4>
+                    <p style="margin-left: 10px;"><b>Nasi Goreng Rempah yang autentik dengan acar yang segar dan kerupuk udang</b></p>
+                    <div class="price">Rp.40.000</div>
+                    <button onclick="pesan('Nasi Goreng',2)" class="btn-style">Pesan</button>
+                    <br>
+                </div>
+            </div>
+</div> <!--TUTUP ROW 1-->
+
+        <div class="row">
+            <div class="col-md-6 my-3 p-4">
+                <div class="card">
+                    <img src="assets/nasi-sei-sapi.png" class="gambar-menu">
+                    <h4 style="margin-left: 10px;">NASI SEI SAPI</h4>
+                    <p style="margin-left: 10px;"><b>Nasi Hangat dengan sei sapi empuk kaya rasa yang Gurih dan Autentik</b></p>
+                    <div class="price">Rp.55.000</div>
+                    <button onclick="pesan('Nasi Sei Sapi',3)" class="btn-style">Pesan</button>
+                    <br>
+                </div>
+            </div>
+
+            <div class="col-md-6 my-3 p-4">
+                <div class="card">
+                    <img src="assets/Nasi-Tongseng-Kambing.png" class="gambar-menu">
+                    <h4 style="margin-left: 10px;">NASI TONGSENG KAMBING</h4>
+                    <p style="margin-left: 10px;"><b>Tongseng kambing dengan kuah santan gurih, rempah melimpah yang nikmat</b></p>
+                    <div class="price">Rp.45.000</div>
+                    <button onclick="pesan('Nasi Tongseng Kambing',4)" class="btn-style">Pesan</button>
+                    <br>
+                </div>
+            </div>
+</div>  <!--TUTUP ROW 2-->
+    </div>
+    </section>
+
+    <section id="kontak" class="bg-tiga">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 my-5">
+                    <div class="info-area">
+                        <h2>Kontak Kami</h2>
+                        <p>Lokasi: Jl. Naripan No.92c, Kb. Pisang, Kec. Sumur Bandung, Kota Bandung, Jawa Barat 40112</p>
+                        <p>Email: kedainyonyarumah.bdg@gmail.com</p>
+                        <p>Telepon: +6285871826424</p>
+                        <p>Website: www.kedainyonyarumah.com</p>
+                    </div>
+                </div>
+                <div class="col-md-8 my-5">
+                    <div class="map-area">
+                       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15842.974285728236!2d107.59784338715819!3d-6.921227800000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e62ef5db5453%3A0x51a7f1f4e3c24bdb!2sKedai%20Nyonya%20Rumah!5e0!3m2!1sen!2sid!4v1778481301415!5m2!1sen!2sid" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<footer class="text-white py-4" style="background-color: rgb(4, 43, 4);;">
+    <div class="container text-center">
+        <h4 class="mb-1">&copy; KedaiNyonyaRumah</h3>
+    </div>
+</footer>
+
+<script>function pesan(menu){
+    alert("Silakan login terlebih dahulu untuk memesan " + menu)
+window.location.href = "login.html"
+}</script>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
